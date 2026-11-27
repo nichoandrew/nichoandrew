@@ -1,7 +1,6 @@
 <div align="center">
 
-<h3><code>nichoandrew@github ~ $ whoami</code></h3>
-
+<h3><code>Who Am I?</code></h3
 <table>
   <tr>
     <td valign="top"><img src="./portrait.svg" width="370" alt="ASCII portrait" /></td>
@@ -11,13 +10,13 @@
 
 <br><br>
 
-<h3><code>nichoandrew@github ~ $ ./contributions.sh</code></h3>
+<h3><code>Contributions</code></h3>
 
 <img src="./contrib-heatmap.svg" width="860" alt="Contribution graph, last 53 weeks" />
 
 <br>
 
-<h3><code>nichoandrew@github ~ $ ls ~/links</code></h3>
+<h3><code>Social Media</code></h3>
 
 <p>
   <a href="https://www.linkedin.com/in/nichoandrewardana"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
