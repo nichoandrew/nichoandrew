@@ -1,0 +1,4 @@
+# Only what the daily GitHub Action needs. Keep this file small: CI installs it
+# on every run, and the portrait toolchain (rembg + opencv) is slow and heavy.
+requests==2.32.3
+beautifulsoup4==4.12.3

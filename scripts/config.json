@@ -1,0 +1,33 @@
+{
+  "username": "nichoandrew",
+  "name": "Nicho Andrew",
+  "prompt": "nichoandrew@github",
+  "role": "Fullstack Developer, Design Graphic, Entrepreneur",
+  "now": "fullstack web developer",
+  "prev": "IT Support at Probation and Parole Office",
+  "stack": "HTML · CSS · PHP · MYSQL · Javascript · Next · TypeScript · React · Node · Python · Tailwind · Framer · Figma · Photoshop · illustrator · canva",
+  "highlights": "14 product · 50+ design",
+  "links": {
+    "github": "https://github.com/nichoandrew",
+    "linkedin": "www.linkedin.com/in/nichoandrewardana",
+    "instagram": "https://www.instagram.com/nichoandrew_"
+  },
+  "snake": {
+    "enabled": true,
+    "segments": 8,
+    "step_ms": 32,
+    "loops": 1
+  },
+  "timezone": "Asia/Balikpapan (UTC+08:00)",
+  "colors": {
+    "text": "#8b949e",
+    "accent": "#39d353",
+    "key": "#58a6ff",
+    "dim": "#484f58"
+  },
+  "ascii": {
+    "cols": 100,
+    "ramp": " .`:-=+*cs#%@",
+    "polarity": "ink"
+  }
+}

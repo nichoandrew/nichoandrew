@@ -1,0 +1,12 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Intermediates: the committed artefacts are the .svg files.
+source-prepped.png
+source-photo.jpg
+source-photo.png
+
+# Local rendering harness, not part of the profile.
+preview.html

@@ -1,0 +1,7 @@
+# Local-only, for turning a photo into ASCII art. Run this once per new photo;
+# the scheduled workflow never needs it.
+-r requirements.txt
+pillow
+numpy
+opencv-python
+rembg
