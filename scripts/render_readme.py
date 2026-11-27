@@ -2,9 +2,10 @@
 
     python scripts/render_readme.py
 
-The prompt string appears in the section headings, so keeping it in config and
-generating the layout means it can never drift between the README, the info
-card and the local preview. Edit scripts/config.json, then re-run this.
+Section headings are plain ("About", "Contributions", "Links") so the layout
+stays readable; the terminal theme lives inside the SVGs themselves, where the
+info card keeps the ``nichoandrew@github ~ $ neofetch`` title bar. Edit
+scripts/config.json, then re-run this.
 """
 
 from __future__ import annotations
@@ -49,8 +50,7 @@ def badges(cfg: dict) -> str:
 
 
 def body(cfg: dict) -> str:
-    prompt = cfg["prompt"]
-    return f"""<h3><code>{prompt} ~ $ whoami</code></h3>
+    return f"""<h3>About</h3>
 
 <table>
   <tr>
@@ -61,13 +61,13 @@ def body(cfg: dict) -> str:
 
 <br><br>
 
-<h3><code>{prompt} ~ $ ./contributions.sh</code></h3>
+<h3>Contributions</h3>
 
 <img src="./contrib-heatmap.svg" width="860" alt="Contribution graph, last 53 weeks" />
 
 <br>
 
-<h3><code>{prompt} ~ $ ls ~/links</code></h3>
+<h3>Links</h3>
 
 <p>
 {badges(cfg)}
