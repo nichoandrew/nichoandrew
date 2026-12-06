@@ -1,70 +1,34 @@
 {
  "username": "nichoandrew",
- "generatedAt": "2026-12-05T15:38:11+00:00",
- "calendarStart": "2025-11-30",
- "calendarEnd": "2026-12-05",
- "total": 88,
- "activeDays": 20,
+ "generatedAt": "2026-12-06T15:39:46+00:00",
+ "calendarStart": "2025-12-07",
+ "calendarEnd": "2026-12-06",
+ "total": 14,
+ "activeDays": 8,
  "stats": {
-  "currentStreak": 8,
-  "longestStreak": 8,
+  "currentStreak": 4,
+  "longestStreak": 4,
   "bestDay": {
-   "date": "2026-11-21",
-   "count": 20
+   "date": "2026-11-27",
+   "count": 4
   },
   "monthly": {
-   "2025-11": 0,
    "2025-12": 0,
    "2026-01": 0,
    "2026-02": 0,
    "2026-03": 0,
    "2026-04": 0,
-   "2026-05": 1,
+   "2026-05": 0,
    "2026-06": 0,
    "2026-07": 0,
    "2026-08": 0,
    "2026-09": 0,
-   "2026-10": 7,
-   "2026-11": 73,
-   "2026-12": 7
+   "2026-10": 0,
+   "2026-11": 10,
+   "2026-12": 4
   }
  },
  "days": [
-  {
-   "date": "2025-11-30",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-12-01",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-12-02",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-12-03",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-12-04",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-12-05",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-12-06",
-   "count": 0,
-   "level": 0
-  },
   {
    "date": "2025-12-07",
    "count": 0,
@@ -807,8 +771,8 @@
   },
   {
    "date": "2026-05-04",
-   "count": 1,
-   "level": 1
+   "count": 0,
+   "level": 0
   },
   {
    "date": "2026-05-05",
@@ -1667,13 +1631,13 @@
   },
   {
    "date": "2026-10-23",
-   "count": 1,
-   "level": 1
+   "count": 0,
+   "level": 0
   },
   {
    "date": "2026-10-24",
-   "count": 4,
-   "level": 2
+   "count": 0,
+   "level": 0
   },
   {
    "date": "2026-10-25",
@@ -1707,8 +1671,8 @@
   },
   {
    "date": "2026-10-31",
-   "count": 2,
-   "level": 1
+   "count": 0,
+   "level": 0
   },
   {
    "date": "2026-11-01",
@@ -1752,8 +1716,8 @@
   },
   {
    "date": "2026-11-09",
-   "count": 2,
-   "level": 1
+   "count": 0,
+   "level": 0
   },
   {
    "date": "2026-11-10",
@@ -1782,8 +1746,8 @@
   },
   {
    "date": "2026-11-15",
-   "count": 4,
-   "level": 2
+   "count": 0,
+   "level": 0
   },
   {
    "date": "2026-11-16",
@@ -1807,33 +1771,33 @@
   },
   {
    "date": "2026-11-20",
-   "count": 3,
-   "level": 2
+   "count": 0,
+   "level": 0
   },
   {
    "date": "2026-11-21",
-   "count": 20,
-   "level": 4
+   "count": 0,
+   "level": 0
   },
   {
    "date": "2026-11-22",
-   "count": 12,
-   "level": 4
+   "count": 0,
+   "level": 0
   },
   {
    "date": "2026-11-23",
-   "count": 5,
-   "level": 3
+   "count": 0,
+   "level": 0
   },
   {
    "date": "2026-11-24",
-   "count": 1,
-   "level": 1
+   "count": 0,
+   "level": 0
   },
   {
    "date": "2026-11-25",
-   "count": 1,
-   "level": 1
+   "count": 0,
+   "level": 0
   },
   {
    "date": "2026-11-26",
@@ -1842,46 +1806,51 @@
   },
   {
    "date": "2026-11-27",
-   "count": 10,
+   "count": 4,
    "level": 4
   },
   {
    "date": "2026-11-28",
-   "count": 8,
+   "count": 4,
    "level": 4
   },
   {
    "date": "2026-11-29",
-   "count": 6,
-   "level": 3
+   "count": 1,
+   "level": 4
   },
   {
    "date": "2026-11-30",
    "count": 1,
-   "level": 1
+   "level": 4
   },
   {
    "date": "2026-12-01",
-   "count": 2,
-   "level": 1
+   "count": 0,
+   "level": 0
   },
   {
    "date": "2026-12-02",
-   "count": 2,
-   "level": 1
+   "count": 1,
+   "level": 4
   },
   {
    "date": "2026-12-03",
-   "count": 2,
-   "level": 1
+   "count": 1,
+   "level": 4
   },
   {
    "date": "2026-12-04",
    "count": 1,
-   "level": 1
+   "level": 4
   },
   {
    "date": "2026-12-05",
+   "count": 1,
+   "level": 4
+  },
+  {
+   "date": "2026-12-06",
    "count": 0,
    "level": 0
   }
