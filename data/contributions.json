@@ -1,13 +1,13 @@
 {
  "username": "nichoandrew",
- "generatedAt": "2026-12-26T13:03:28+00:00",
- "calendarStart": "2025-12-21",
- "calendarEnd": "2026-12-26",
- "total": 33,
- "activeDays": 26,
+ "generatedAt": "2026-12-27T13:17:06+00:00",
+ "calendarStart": "2025-12-28",
+ "calendarEnd": "2026-12-27",
+ "total": 34,
+ "activeDays": 27,
  "stats": {
-  "currentStreak": 11,
-  "longestStreak": 11,
+  "currentStreak": 12,
+  "longestStreak": 12,
   "bestDay": {
    "date": "2026-11-27",
    "count": 4
@@ -25,45 +25,10 @@
    "2026-09": 0,
    "2026-10": 0,
    "2026-11": 10,
-   "2026-12": 23
+   "2026-12": 24
   }
  },
  "days": [
-  {
-   "date": "2025-12-21",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-12-22",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-12-23",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-12-24",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-12-25",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-12-26",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-12-27",
-   "count": 0,
-   "level": 0
-  },
   {
    "date": "2025-12-28",
    "count": 0,
@@ -1881,6 +1846,11 @@
   },
   {
    "date": "2026-12-26",
+   "count": 1,
+   "level": 2
+  },
+  {
+   "date": "2026-12-27",
    "count": 0,
    "level": 0
   }
