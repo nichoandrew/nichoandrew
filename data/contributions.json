@@ -1,13 +1,13 @@
 {
  "username": "nichoandrew",
- "generatedAt": "2026-12-31T14:31:51+00:00",
+ "generatedAt": "2027-01-01T14:58:02+00:00",
  "calendarStart": "2025-12-28",
- "calendarEnd": "2026-12-31",
- "total": 38,
- "activeDays": 31,
+ "calendarEnd": "2027-01-01",
+ "total": 39,
+ "activeDays": 32,
  "stats": {
-  "currentStreak": 16,
-  "longestStreak": 16,
+  "currentStreak": 17,
+  "longestStreak": 17,
   "bestDay": {
    "date": "2026-11-27",
    "count": 4
@@ -25,7 +25,8 @@
    "2026-09": 0,
    "2026-10": 0,
    "2026-11": 10,
-   "2026-12": 28
+   "2026-12": 29,
+   "2027-01": 0
   }
  },
  "days": [
@@ -1871,6 +1872,11 @@
   },
   {
    "date": "2026-12-31",
+   "count": 1,
+   "level": 2
+  },
+  {
+   "date": "2027-01-01",
    "count": 0,
    "level": 0
   }
