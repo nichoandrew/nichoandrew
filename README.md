@@ -1,12 +1,14 @@
 <div align="center">
 
-<h3><code>Who Am I?</code></h3
-<table>
-  <tr>
-    <td valign="top"><img src="https://raw.githubusercontent.com/nichoandrew/nichoandrew/main/portrait.svg?v=2" width="370" alt="ASCII portrait" /></td>
-    <td valign="top"><img src="https://raw.githubusercontent.com/nichoandrew/nichoandrew/main/info-card.svg?v=2" width="490" alt="Info card" /></td>
-  </tr>
-</table>
+<h3><code>Who Am I?</code></h3>
+
+<p>
+  <img src="https://raw.githubusercontent.com/nichoandrew/nichoandrew/main/portrait.svg?v=2" width="370" alt="ASCII portrait" />
+</p>
+
+<p>
+  <img src="https://raw.githubusercontent.com/nichoandrew/nichoandrew/main/info-card.svg?v=2" width="490" alt="Info card" />
+</p>
 
 <br><br>
 

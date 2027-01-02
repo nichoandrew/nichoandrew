@@ -50,24 +50,25 @@ def badges(cfg: dict) -> str:
 
 
 def body(cfg: dict) -> str:
-    return f"""<h3>About</h3>
+    return f"""<h3><code>Who Am I?</code></h3>
 
-<table>
-  <tr>
-    <td valign="top"><img src="https://raw.githubusercontent.com/nichoandrew/nichoandrew/main/portrait.svg?v=2" width="370" alt="ASCII portrait" /></td>
-    <td valign="top"><img src="https://raw.githubusercontent.com/nichoandrew/nichoandrew/main/info-card.svg?v=2" width="490" alt="Info card" /></td>
-  </tr>
-</table>
+<p>
+  <img src="https://raw.githubusercontent.com/nichoandrew/nichoandrew/main/portrait.svg?v=2" width="370" alt="ASCII portrait" />
+</p>
+
+<p>
+  <img src="https://raw.githubusercontent.com/nichoandrew/nichoandrew/main/info-card.svg?v=2" width="490" alt="Info card" />
+</p>
 
 <br><br>
 
-<h3>Contributions</h3>
+<h3><code>Contributions</code></h3>
 
 <img src="./contrib-heatmap.svg" width="860" alt="Contribution graph, last 53 weeks" />
 
 <br>
 
-<h3>Links</h3>
+<h3><code>Social Media</code></h3>
 
 <p>
 {badges(cfg)}
