@@ -146,7 +146,8 @@ def build_svg(rows: list[str], cols: int, colors: dict) -> str:
         if row.strip():
             body.append(
                 f'<g clip-path="url(#{clip_id})">'
-                f'<text xml:space="preserve" x="0" y="{y + LINE_H * 0.80:.2f}">'
+                f'<text xml:space="preserve" x="0" y="{y + LINE_H * 0.80:.2f}" '
+                f'textLength="{width:.2f}" lengthAdjust="spacing">'
                 f"{escape(row)}</text></g>"
             )
         body.append(
